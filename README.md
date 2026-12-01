@@ -1,4 +1,4 @@
-# qce26 notebooks
+# IEEE QCE 2026 notebooks
 
 - `homework/grover_proj_empty.ipynb` — Quantum Algorithms (qalgo) homework question sheet.
 - `homework/drag_cr_proj_empty.ipynb` — Quantum Control (qctrl) homework question sheet.
@@ -29,4 +29,4 @@ If the conda solve fails on another platform, relax or drop the exact pins in `e
 
 If you use these notebooks, you can cite our work:
 
-F. P. Nugraha, J. Liu, and Q. Shao, “A Graduate-Level Hands-On Course: From Design to Fabrication of Superconducting Quantum Chip Using Free and Open-Source Tools,” in IEEE International Conference on Quantum Computing and Engineering (QCE) 2026. DOI is still not available since the conference just concluded less than 3 months ago.
+F. P. Nugraha, J. Liu, and Q. Shao, “A Graduate-Level Hands-On Course: From Design to Fabrication of Superconducting Quantum Chip Using Free and Open-Source Tools,” in IEEE International Conference on Quantum Computing and Engineering (QCE) 2026.
