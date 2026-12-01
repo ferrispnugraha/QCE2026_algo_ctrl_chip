@@ -29,4 +29,4 @@ If the conda solve fails on another platform, relax or drop the exact pins in `e
 
 If you use these notebooks, you can cite our work:
 
-F. P. Nugraha, J. Liu, and Q. Shao, “A Graduate-Level Hands-On Course: From Design to Fabrication of Superconducting Quantum Chip Using Free and Open-Source Tools,” in IEEE International Conference on Quantum Computing and Engineering (QCE) 2026.
+Ferris Prima Nugraha, Jiacheng Liu, and Qiming Shao, “A Graduate-Level Hands-On Course: From Design to Fabrication of Superconducting Quantum Chip Using Free and Open-Source Tools,” in IEEE International Conference on Quantum Computing and Engineering (QCE) 2026.
